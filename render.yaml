@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pondpilot
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm run hosted
+    envVars:
+      - key: MONGODB_URI
+        sync: false

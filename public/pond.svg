@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#66bbb2"/><stop offset="1" stop-color="#b8d8ad"/></linearGradient>
+    <linearGradient id="water" x2=".7" y2="1"><stop stop-color="#68c6b8"/><stop offset=".55" stop-color="#259b9b"/><stop offset="1" stop-color="#14777f"/></linearGradient>
+    <linearGradient id="bank" x2="0" y2="1"><stop stop-color="#78a772"/><stop offset="1" stop-color="#416e52"/></linearGradient>
+    <pattern id="waterlines" width="100" height="24" patternUnits="userSpaceOnUse">
+      <path d="M4 7h27m19 8h37m-8-11h14M8 21h15" stroke="#bce6d0" stroke-opacity=".25" stroke-width="1.4" stroke-linecap="round"/>
+    </pattern>
+    <g id="tree">
+      <path d="M0 0v20" stroke="#426851" stroke-width="3"/>
+      <path d="M0-29c-8 0-13 8-11 15-7 4-6 15 1 18 5 6 19 5 23-1 6-6 3-14-2-17 2-8-4-15-11-15z" fill="#457d66"/>
+      <path d="M0-26c-7 4-9 10-7 15-6 4-6 11-2 15 4 3 8 4 12 3-6-10-5-21-3-33z" fill="#689d72"/>
+    </g>
+    <g id="reeds" stroke-linecap="round" fill="none">
+      <path d="M0 0q-5-20-13-29M1 0q2-24 10-37M3 0q11-18 19-23M-2 0q-12-12-20-14M5 0q2-15 1-25" stroke="#426c48" stroke-width="2.3"/>
+      <path d="M-13-29l-2-6m26-2 2-6m9 20 4-4" stroke="#c9a65f" stroke-width="3"/>
+    </g>
+    <g id="aerator">
+      <ellipse cy="8" rx="39" ry="9" fill="#126c77" opacity=".48"/>
+      <ellipse cy="6" rx="32" ry="5" fill="#c7d6ae"/>
+      <path d="M-22 4l5-9h34l5 9" fill="#356a67"/>
+      <path d="M-14-4v9m28-9v9" stroke="#e4c77d" stroke-width="4"/>
+      <circle cy="-5" r="7" fill="#d5a94f"/>
+      <path d="M-2-7q-14-21-29-22M2-7q13-23 31-23M0-10q-3-20-10-26" fill="none" stroke="#d1f0e6" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+      <g fill="#d7f2e3"><circle cx="-32" cy="-28" r="2"/><circle cx="-23" cy="-34" r="1.8"/><circle cx="33" cy="-29" r="2"/><circle cx="24" cy="-37" r="1.7"/><circle cx="-10" cy="-36" r="1.6"/></g>
+      <path d="M-45 12q45 12 90 0m-78 7q33 7 66 0" fill="none" stroke="#9ddac7" stroke-width="1.6" opacity=".8"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h760v300H0z"/>
+  <circle cx="594" cy="48" r="26" fill="#f4df9c" opacity=".9"/>
+  <path d="M0 104q70-42 125-20t113-8q46-26 94-6t82-15q61-37 113-9t97 3q64-24 136 2v100H0z" fill="#80ae89"/>
+  <path d="M0 113q66-24 123-18t98-5q44-24 91-4t89 4q55-27 101-10t86 1q87-26 172 1v78H0z" fill="#63977c"/>
+  <path d="M0 125q94-15 154-12t110-12q72-12 147 4t136-10q92-15 213 6v67H0z" fill="#88a96d"/>
+  <g opacity=".9">
+    <use href="#tree" transform="translate(90 108) scale(.62)"/><use href="#tree" transform="translate(110 109) scale(.78)"/>
+    <use href="#tree" transform="translate(130 112) scale(.52)"/><use href="#tree" transform="translate(155 110) scale(.67)"/>
+    <use href="#tree" transform="translate(176 110) scale(.52)"/><use href="#tree" transform="translate(641 102) scale(.67)"/>
+    <use href="#tree" transform="translate(661 103) scale(.9)"/><use href="#tree" transform="translate(681 105) scale(.62)"/>
+    <use href="#tree" transform="translate(711 107) scale(.72)"/><use href="#tree" transform="translate(732 108) scale(.57)"/>
+  </g>
+  <path d="M0 137q122-24 264-18l310-15q110-5 186 13v183H0z" fill="url(#bank)"/>
+  <path d="M0 164q97-34 231-36l343-17q104-4 186 17v172H0z" fill="#b3a977"/>
+  <path d="M0 172q101-32 231-36l343-18q106-4 186 17v165H0z" fill="#80ab86"/>
+  <path d="M0 183q108-34 232-39l340-19q105-4 188 17v158H0z" fill="url(#water)"/>
+  <path d="M0 183q108-34 232-39l340-19q105-4 188 17v158H0z" fill="url(#waterlines)"/>
+  <path d="M0 183q108-34 232-39l340-19q105-4 188 17" fill="none" stroke="#d2dcad" stroke-width="3" opacity=".7"/>
+  <path d="M191 162q95-9 166-11m92-9q111-12 185-8M30 205q74-21 138-27m368 34q70 3 134-2" fill="none" stroke="#a0d4bb" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <use href="#aerator" transform="translate(383 188) scale(.75)"/>
+  <use href="#aerator" transform="translate(600 223) scale(1.15)"/>
+  <path d="M0 257q73-6 133 16t136 27H0z" fill="#60885d"/>
+  <path d="M0 269q67-7 130 16t97 15H0z" fill="#77965f"/>
+  <use href="#reeds" transform="translate(22 271) scale(1.1)"/>
+  <use href="#reeds" transform="translate(48 272) scale(.72)"/>
+  <use href="#reeds" transform="translate(91 282) scale(.88)"/>
+  <use href="#reeds" transform="translate(121 290) scale(.65)"/>
+  <g fill="none" stroke="#487f70" stroke-width="1.8" stroke-linecap="round">
+    <path d="M302 44q6-5 12 1 5-6 12-6M339 32q4-3 8 1 4-5 8-5"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "pondpilot-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "mobile": "node server.js --mobile",
+    "hosted": "node server.js --hosted",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.16.0 <21 || >=22.3.0"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/tel": "^1.0.0",
+    "bmp-js": "^0.1.0",
+    "mongodb": "^6.22.0",
+    "officeparser": "^6.1.1",
+    "pdf-parse": "^2.4.5",
+    "sharp": "^0.34.5",
+    "tesseract.js": "^6.0.1",
+    "word-extractor": "^1.0.4",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
